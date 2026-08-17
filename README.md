@@ -121,4 +121,4 @@ All reads and writes go through a shared concurrent `DispatchQueue`. Reads are s
 ## Requirements
 
 - Swift 6.0+
-- iOS 13+ / macOS 10.15+ / tvOS 13+ / watchOS 6+ / visionOS 1+
+- iOS 13+ / macOS 14+ / tvOS 13+ / watchOS 6+ / visionOS 1+
